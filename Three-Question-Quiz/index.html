@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EdBytes Full Stack Development Internship - Milestone 4: A Three-Question Quiz built with HTML5, CSS3, and Vanilla JavaScript.">
+  <title>Three-Question Quiz | EdBytes Milestone 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="quiz-card" aria-labelledby="quiz-title">
+      <header class="quiz-header">
+        <span class="badge">EdBytes Milestone 4</span>
+        <h1 id="quiz-title">Three-Question Quiz</h1>
+        <p class="subtitle">Test your core web development knowledge.</p>
+      </header>
+
+      <!-- Active Quiz View -->
+      <div id="quiz-container">
+        <div class="progress-section">
+          <div class="progress-meta">
+            <span id="progress-text">Question 1 of 3</span>
+            <span id="score-tracker">Score: 0/3</span>
+          </div>
+          <div
+            class="progress-track"
+            role="progressbar"
+            aria-label="Quiz progress"
+            aria-valuemin="0"
+            aria-valuemax="3"
+            aria-valuenow="1"
+            id="progress-bar-container"
+          >
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <h2 id="question-text" class="question-text"></h2>
+
+        <div id="answers-container" class="answers-container" role="group" aria-label="Answer choices"></div>
+
+        <div id="feedback-box" class="feedback-box hidden" aria-live="polite" role="status"></div>
+
+        <div class="actions">
+          <button type="button" id="next-btn" class="btn btn-primary hidden">
+            Next Question
+          </button>
+        </div>
+      </div>
+
+      <!-- Final Results View -->
+      <div id="result-container" class="result-container hidden" aria-live="polite">
+        <div class="result-icon" aria-hidden="true">★</div>
+        <h2 class="result-heading">Quiz Complete!</h2>
+        <p class="result-score-label">Your Final Score</p>
+        <p id="final-score" class="final-score">0/3</p>
+        <p id="result-message" class="result-message"></p>
+        <button type="button" id="restart-btn" class="btn btn-primary">
+          Restart Quiz
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
